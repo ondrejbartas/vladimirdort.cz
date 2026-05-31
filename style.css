@@ -130,6 +130,7 @@ a[href^="mailto"]:hover,a[href^="tel"]:hover{color:var(--gold)}
 }
 @media(max-width:760px){
   .section{padding:68px 0}
+  .nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:#f7f1e8}
   .burger{display:flex;flex-direction:column;gap:5px;cursor:pointer;z-index:50}
   .burger span{width:26px;height:2px;background:var(--choc-deep);transition:.3s}
   .menu{position:fixed;inset:0 0 0 auto;width:78%;max-width:320px;background:var(--cream);flex-direction:column;justify-content:center;gap:26px;transform:translateX(100%);transition:transform .35s;box-shadow:-20px 0 60px rgba(0,0,0,.18)}
